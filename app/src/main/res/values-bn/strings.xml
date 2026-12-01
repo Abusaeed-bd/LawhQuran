@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lawh Quran</string>
+
+    <string name="tab_read">পড়ুন</string>
+    <string name="tab_hifz">মুখস্থ</string>
+    <string name="tab_revision">রিভিশন</string>
+    <string name="tab_progress">অগ্রগতি</string>
+    <string name="tab_settings">সেটিংস</string>
+
+    <string name="read_desc">সূরার তালিকা, আয়াত ধরে পড়া, বুকমার্ক আর সার্চ এখানে আসবে।</string>
+    <string name="hifz_desc">আপনার মুখস্থের পরিকল্পনা, দৈনিক সবক আর অনুশীলন মোড এখানে আসবে।</string>
+    <string name="revision_desc">সবক, সাবকি আর মানজিলের রিভিশন তালিকা এখানে আসবে।</string>
+    <string name="progress_desc">স্ট্রিক, মুখস্থ হওয়া আয়াত আর সাপ্তাহিক সারাংশ এখানে আসবে।</string>
+    <string name="coming_read">মাইলস্টোন ২–৪-এ আসছে</string>
+    <string name="coming_hifz">মাইলস্টোন ৬–৭-এ আসছে</string>
+    <string name="coming_revision">মাইলস্টোন ৯-এ আসছে</string>
+    <string name="coming_progress">মাইলস্টোন ১০-এ আসছে</string>
+
+    <string name="settings_appearance">থিম</string>
+    <string name="theme_system">ফোনের মতো</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+
+    <string name="settings_language">ভাষা</string>
+    <string name="lang_bn">বাংলা</string>
+    <string name="lang_en">English</string>
+
+    <string name="settings_about">অ্যাপ সম্পর্কে</string>
+    <string name="settings_licenses">ওপেন সোর্স লাইসেন্স</string>
+    <string name="version_label">ভার্সন %1$s</string>
+
+    <string name="licenses_title">ওপেন সোর্স লাইসেন্স</string>
+    <string name="licenses_intro">Lawh Quran নিচের Android লাইব্রেরিগুলো দিয়ে বানানো। এগুলো Apache License 2.0-এর অধীনে বিতরণ করা হয়; লাইসেন্সের পুরো লেখা নিচে দেওয়া আছে।</string>
+    <string name="back">ফিরে যান</string>
+</resources>

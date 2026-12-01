@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A simple lawh (wooden writing tablet) with three lines of text, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- handle -->
+    <path
+        android:fillColor="#FFE9D8B4"
+        android:pathData="M48,26 L60,26 Q63,26 63,29 L63,33 L45,33 L45,29 Q45,26 48,26 Z" />
+    <!-- board -->
+    <path
+        android:fillColor="#FFE9D8B4"
+        android:pathData="M37,33 L71,33 Q75,33 75,37 L75,78 Q75,82 71,82 L37,82 Q33,82 33,78 L33,37 Q33,33 37,33 Z" />
+    <!-- lines of writing -->
+    <path
+        android:fillColor="#FF1F5C4A"
+        android:pathData="M40,44 L68,44 L68,48 L40,48 Z" />
+    <path
+        android:fillColor="#FF1F5C4A"
+        android:pathData="M40,55 L68,55 L68,59 L40,59 Z" />
+    <path
+        android:fillColor="#FF1F5C4A"
+        android:pathData="M46,66 L68,66 L68,70 L46,70 Z" />
+</vector>
